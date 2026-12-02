@@ -38,8 +38,21 @@ void tambahPeminjaman(Peminjaman data[], int *jumlah) {
     (*jumlah)++;
     printf("Berhasil ditambahkan (ID: %d).\n", p.id);
 }
-void tampilSemua(){
-
+void tampilSemua(Peminjaman data[], int jumlah){
+    if (jumlah == 0) {
+            printf("Belum ada data.\n");
+            return;
+        }
+        printf("%s %s %s %s %s %s %s\n",
+            "ID", "Judul", "Peminjam", "Pinjam", "Batas", "Status", "Denda");
+        printf("-------------------------------------------------------------------------------\n");
+        for (int i = 0; i < jumlah; i++) {
+            printf("%d %s %s %d-%d-%d %d-%d-%d %s Rp%d\n",
+                data[i].id, data[i].judul, data[i].peminjam,
+                data[i].tanggalPinjam, data[i].bulanPinjam, data[i].tahunPinjam,
+                data[i].tanggalBatas, data[i].bulanBatas, data[i].tahunBatas,
+                data[i].udahKembali ? "Kembali" : "Dipinjam", data[i].denda);
+        }
 }
 void kembalikanBuku(){
 
@@ -54,6 +67,7 @@ void cariPeminjam(){
 
 }
 int main (){
+    Peminjaman data[MAKS];
     
 }
 // ppppppp

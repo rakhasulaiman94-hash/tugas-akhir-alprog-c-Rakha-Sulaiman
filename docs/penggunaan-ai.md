@@ -31,7 +31,9 @@ Saya menggunakan AI untuk membantu saya dalam belajar di tugas ini. Bantuan yang
     }"
 
     sehingga apa yang ai beritahu saya implementasikan dalam kode saya.
-    
-2. 
+
+2. saya pun bertanya kepada ai bagaimana membuat akun github, dan juga bagaimana cara menghubungkan vscode dengan github.
+
+3. 
 
  

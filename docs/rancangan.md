@@ -14,7 +14,9 @@ Rancangan
 
 2. Daftar Fungsi dan guna nya
 
-    void tambah peminjaman -> Input data baru, cek kapasitas data(50), dan simpan ke array
+   (1).void tambahPeminjaman -> Input data baru, cek kapasitas data(50), dan simpan ke array
+
+   (2).void tampilSemua -> Nampilin semua data yang sudah ter input atau pesan jika kosong 
 
 
     
