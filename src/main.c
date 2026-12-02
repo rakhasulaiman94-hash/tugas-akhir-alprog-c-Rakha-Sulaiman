@@ -38,6 +38,9 @@ void tambahPeminjaman(Peminjaman data[], int *jumlah) {
     (*jumlah)++;
     printf("Berhasil ditambahkan (ID: %d).\n", p.id);
 }
+void tampilSemua(){
+    
+}
 // ppppppp
 
 
