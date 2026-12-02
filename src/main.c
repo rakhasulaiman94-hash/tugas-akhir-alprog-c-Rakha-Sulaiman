@@ -39,6 +39,21 @@ void tambahPeminjaman(Peminjaman data[], int *jumlah) {
     printf("Berhasil ditambahkan (ID: %d).\n", p.id);
 }
 void tampilSemua(){
+
+}
+void kembalikanBuku(){
+
+}
+void rekapKeterlambatan(){
+
+}
+void urutkanBatasKembali(){
+
+}
+void cariPeminjam(){
+
+}
+int main (){
     
 }
 // ppppppp
