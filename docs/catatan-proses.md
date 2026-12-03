@@ -1,9 +1,11 @@
-Pemilihan ide dan usulan masalah
-
+1. Pemilihan ide dan usulan masalah
 Tanggal: 27-11-2026 sampai 1-12-2026
 Pekerjaan: Mencari ide topik dan saya memilih peminjaman buku rak baca mini/rak baca di taman baca, lalu saya membuat usulan masalah satu halaman.
 
-Mengerjakan struktur yang diminta
-
+2. Mengerjakan struktur yang diminta
 Tanggal: 2-12-2026
 Pekerjaan: Menulis kode struct Peminjaman,menambahkan beberapa fungsi, sekaligus mengerjakan catatanproses, penggunaan AI, dan rancangan.
+
+3. mengerjakan struktur yang diminta
+Tanggal: 2-12-2026 - 3-12-2026
+Pekerjaan: menyelesaikan kode, membuat rancangan, membuat penggunaan ai, membuat catatan proses.
