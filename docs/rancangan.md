@@ -31,7 +31,7 @@ Rancangan
 
 3. Flowchart Program
 
-![Flowchart Program](Flowchart.jpeg)
+![Flowchart Program](images/Flowchart.jpeg)
 
 4. Progres kode non-final
 ???? bingung huhuhhuu
