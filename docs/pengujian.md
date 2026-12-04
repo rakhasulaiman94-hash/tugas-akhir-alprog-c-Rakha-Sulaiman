@@ -14,11 +14,15 @@ Peminjam "xyz" tidak ditemukan."
 Data berhasil diurutkan berdasarkan batas kembali terdekat:
 ID Judul Peminjam Pinjam Batas Status Denda
 -------------------------------------------------------------------------------
-3 No longer human rian 8-10-2026 15-10-2026 Dipinjam Rp0
-1 bumi manusia Rakha 1-11-2026 8-11-2026 Dipinjam Rp0
-2 Laskar pelangi Kalyca 8-11-2026 15-11-2026 Dipinjam Rp0
-4 Ayahku bukan pembohong Fatir 1-12-2026 8-12-2026 Dipinjam Rp0
-5 Luka cita Dimmy 12-12-2026 18-12-2026 Dipinjam Rp0
+        3 No longer human rian 8-10-2026 15-10-2026 Dipinjam Rp0
+        
+        1 bumi manusia Rakha 1-11-2026 8-11-2026 Dipinjam Rp0
+        
+        2 Laskar pelangi Kalyca 8-11-2026 15-11-2026 Dipinjam Rp0
+        
+        4 Ayahku bukan pembohong Fatir 1-12-2026 8-12-2026 Dipinjam Rp0
+        
+        5 Luka cita Dimmy 12-12-2026 18-12-2026 Dipinjam Rp0
 
 6. Memilih menu diluar (1-6): Pilih menu '9' maka ouput akan "Pilihan tidak valid."
 
