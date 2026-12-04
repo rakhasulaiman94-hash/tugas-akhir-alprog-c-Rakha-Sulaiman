@@ -9,3 +9,9 @@ Pekerjaan: Menulis kode struct Peminjaman,menambahkan beberapa fungsi, sekaligus
 3. mengerjakan struktur yang diminta
 Tanggal: 2-12-2026 - 3-12-2026
 Pekerjaan: menyelesaikan kode, membuat rancangan, membuat penggunaan ai, membuat catatan proses.
+
+4. Mengerjakan struktur yang diminta
+Tanggal: 4-12-2026
+Pekerjaan: menyelesaikan pengujian.
+
+5. 

@@ -13,7 +13,7 @@ Pengguna yang tertuju adalah warga yang ingin meminjam buku dan juga pengelola t
 
 C.	Bukti konteks
 
-Pada saat saya berada di lingkungan tersebut saya sempat bertanya kepada pihak pengelola terkait sistem peminjmama buku, pihak pengelola mengakui bahwa mereka sangat lelah dan kesulitan mencari buku yang tidak ada dalam rak dan pendataan bulanan buku menjadi terganggu.
+Pada saat saya berada di lingkungan tersebut saya sempat bertanya kepada pihak pengelola terkait sistem peminjmaman buku, pihak pengelola mengakui bahwa mereka sangat lelah dan kesulitan mencari buku yang tidak ada dalam rak dan pendataan bulanan buku menjadi terganggu.
 
 D.	Solusi
 
