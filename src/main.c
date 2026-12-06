@@ -10,7 +10,7 @@ typedef struct {
     char peminjam[30];
     int tanggalPinjam, bulanPinjam, tahunPinjam;
     int tanggalBatas, bulanBatas, tahunBatas;
-    int udahKembali; // 0 = Dipinjam, 1 = Kembali
+    int udahKembali;
     int denda;
 } Peminjaman;
 
@@ -68,7 +68,7 @@ void kembalikanBuku(Peminjaman data[], int jumlah){
                 printf("Tanggal kembali (DD-MM-YYYY)  : ");
                 scanf("%d-%d-%d", &d, &m, &y);
 
-                // Konversi sederhana ke total hari (1 tahun = 365 hari, 1 bulan = 30 hari)
+               
                 int hariBatas = data[i].tahunBatas * 365 + data[i].bulanBatas * 30 + data[i].tanggalBatas;
                 int hariKembali = y * 365 + m * 30 + d;
                 int telat = hariKembali - hariBatas;
@@ -135,7 +135,7 @@ void cariPeminjam(Peminjaman data[], int jumlah){
     scanf(" %[^\n]", cari);
 
     for (int i = 0; i < jumlah; i++) {
-        // strstr mengecek apakah teks 'cari' ada di dalam nama peminjam (case-sensitive)
+       
         if (strstr(data[i].peminjam, cari) != NULL) {
             printf("[%d] %s | Peminjam: %s | Batas: %02d-%02d-%04d | Status: %s\n",
                    data[i].id, data[i].judul, data[i].peminjam,
@@ -176,6 +176,6 @@ int main (){
     } while (pilihan != 0);
 
 }
-// ppppppp
+
 
 
