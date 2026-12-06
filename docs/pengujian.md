@@ -3,7 +3,7 @@ Pengujian dilakukan di terminal melalui software vscode.
 1. Alur biasa:Memilih menu 1, meng input judul buku "Bumi manusia", peminjam "Rakha"pinjam 01-11-2026, batas 08-11-2026. data otomatis tersimpan dengan id 1 lalu ketika memilih menu 2 maka data akan muncul dengan format menampilkan 1 baris: 1 bumi manusia Rakha 1-11-2026 8-11-2026 Dipinjam Rp0.
 
 2. Alur ketika tidak ada data: Langsung memilih menu 2 maka output akan "Belum ada data", memilih menu 3 menginput id maka output akan "ID tidak ditemukan", memilih menu 4 dan meneginput maka output akan "- Tidak ada buku terlambat." memilih menu 5 dan menginput maka output akan "Belum ada data",memilih menu 6 dan menginput maka output akan "budi Peminjam "budi" tidak ditemukan." 
-
+    
 3. Mencari nama peminjam dan ditemukan: Menginput terlebih dahulu peminjam hingga tersimpan, lalu ketika ingin mencari peminjam pilih menu 6, cari nama misal nama kalyca namun cari hanya sepenggaln saja seperti kal, maka data akan muncul "Masukkan nama peminjam yang dicari: Kal
 [2] Laskar pelangi | Peminjam: Kalyca | Batas: 15-11-2026 | Status: Dipinjam"
 
