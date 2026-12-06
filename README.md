@@ -13,7 +13,7 @@ Ringkasan
 Masalah: pengelola rak baca kecil (taman baca) mencatat peminjaman di buku tulis, sehingga sulit melihat buku yang belum kembali, siapa peminjamnya, dan siapa yang paling lama terlambat.
 Calon pengguna: penjaga/pengelola rak baca.         
 Solusi: program C berbasis terminal yang menyimpan data peminjaman, menghitung keterlambatan dan denda, merekap buku yang belum kembali, serta mengurutkan dan mencari data.            
-Batasan: tanpa GUI/internet/basis data; data hanya di memori (hilang saat program ditutup), kapasitas 50 transaksi, tanggal dimasukkan manual dan tidak divalidasi, selisih hari dihitung dengan pendekatan 1 bulan = 30 hari, pencarian peka huruf besar/kecil, tidak ada edit/hapus data dan tidak ada notifikasi ke peminjam.
+Batasan: tanpa GUI/internet/basis data, data hanya di memori (hilang saat program ditutup), kapasitas 50 transaksi, tanggal dimasukkan manual dan tidak divalidasi, selisih hari dihitung dengan pendekatan 1 bulan = 30 hari, pencarian peka huruf besar/kecil, tidak ada edit/hapus data dan tidak ada notifikasi ke peminjam.
 
 Daftar fitur    
 Tambah peminjaman
