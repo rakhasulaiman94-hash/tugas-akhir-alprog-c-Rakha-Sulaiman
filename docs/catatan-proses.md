@@ -21,3 +21,7 @@ Pekerjaan: Menulis kode struct Peminjaman,menambahkan beberapa fungsi, sekaligus
 6. Mengerjakan stuktur tugas    
     Tanggal: 6-12-2026
     Pekerjaan: Membuat video dan mengisi readme.md
+
+7. Mengerjakan stuktur tugas    
+    Tanggal: 8-12-2026
+    Pekerjaan: Menyelesaikan yang belum belum.

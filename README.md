@@ -78,5 +78,5 @@ Pencarian hanya berdasarkan nama dan peka huruf besar/kecil.
 Denda memakai tarif tetap Rp500 per hari.           
 
 Sumber pustaka/kode         
-Pustaka standar C (stdio.h, string.h). strstr dipakai untuk mencocokkan potongan nama di dalam perulangan Sequential Search; qsort/bsearch tidak dipakai.
+Pustaka standar C (stdio.h, string.h). strstr dipakai untuk mencocokkan potongan nama di dalam perulangan Sequential Search, qsort/bsearch tidak dipakai.
 Algoritma Insertion Sort dan Sequential Search 
