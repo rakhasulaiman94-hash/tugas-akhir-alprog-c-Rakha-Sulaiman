@@ -47,7 +47,8 @@ Pilih 1 untuk mengisi buku pinjaman, nama peminjam dan tanggal dibalikin.
 Pilih 2 untuk melihat data, lalu 5 untuk mengurutkan berdasarkan batas kembali. 
 Pilih 6 ketik Kal untuk mencari peminjam "Kalyca" (huruf besar/kecil harus sama).   
 Pilih 3 isi ID 2 dan tanggal 19-11-2026 untuk mengembalikan buku dan melihat denda Rp2000.  
-Pilih 4 isi 12-12-2026 untuk melihat rekap keterlambatan.   
+Pilih 4 isi 12-12-2026 untuk melihat rekap keterlambatan.  
+pilih 5 untuk mengurutkan buku dengan batas kembali terdekat.
 
 Format tanggal: DD-MM-YYYY. Masukkan angka untuk menu.
 

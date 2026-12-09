@@ -25,3 +25,8 @@ Pekerjaan: Menulis kode struct Peminjaman,menambahkan beberapa fungsi, sekaligus
 7. Mengerjakan stuktur tugas    
     Tanggal: 8-12-2026
     Pekerjaan: Menyelesaikan yang belum belum.
+
+7. Mengerjakan stuktur tugas    
+    Tanggal: 9-12-2026
+    Pekerjaan: Menyelesaikan flowchart.
+
