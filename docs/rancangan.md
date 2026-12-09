@@ -31,7 +31,20 @@ Rancangan
 
 3. Flowchart Program
 
+Flowchart inti      
 ![Flowchart Program](images/Flowchart.jpeg)
+Flowchart menu 1
+![Flowchart Program](images/flowchart1.jpg)     
+Flowchart menu 2        
+![Flowchart Program](images/flowchart2.jpg)     
+Flowchart menu 3        
+![Flowchart Program](images/flowchart3.jpg)         
+Flowchart menu 4        
+![Flowchart Program](images/flowchart4.jpg)     
+Flowchart menu 5        
+![Flowchart Program](images/flowchart5.jpg)         
+Flowchart menu 6        
+![Flowchart Program](images/flowchart6.jpg)
 
 4. Progres kode non-final
 #include <stdio.h>
@@ -104,7 +117,7 @@ void kembalikanBuku(Peminjaman data[], int jumlah) {
             printf("Tanggal kembali (DD-MM-YYYY)  : ");
             scanf("%d-%d-%d", &d, &m, &y);
 
-            // Sementara: 1 tahun = 365 hari, 1 bulan = 30 hari
+           
             int hariBatas = data[i].tahunBatas * 365 + data[i].bulanBatas * 30 + data[i].tanggalBatas;
             int hariKembali = y * 365 + m * 30 + d;
             int telat = hariKembali - hariBatas;
